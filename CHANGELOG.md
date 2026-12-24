@@ -1,17 +1,17 @@
 # Changelog
 
-## [Unreleased] (v3.0.0)
+## [Released] (v3.0.0)
 
 ### 🚀 New Features
-- Optional `versionId` parameter in DID Document lookup (`/api/v1/did-doc`)
-- LSS API key authentication (`lss` profile, `lss.api-key`)
+- Added an optional `versionId` parameter to `GET /api-gateway/api/v1/did-doc`. Omit it to retrieve the latest DID Document.
+- Added API key authentication for Ledger Service (LSS) requests. With the `lss` profile, the gateway sends `lss.api-key` in the `X-API-Key` header.
 
 ### 🔧 Changes
-- Replaced local utilities with did-common-sdk-server 3.0.0
-- Updated the Dockerfile Java image to eclipse-temurin 21 (jammy)
-- Server version 3.0.0 (`did-api-server-3.0.0.jar`)
-
-## [Released] (v2.0.0)
+- Updated the server to 3.0.0 (`did-api-server-3.0.0.jar`).
+- Replaced local utilities with `did-common-sdk-server` 3.0.0.
+- Updated `did-crypto-sdk-server` to the same 3.0.0 JAR used by the other OpenDID servers.
+- Updated the Docker image to Eclipse Temurin 21 (Jammy).
+- Updated the release workflow to use the `V3.0.0` tag, list each commit on a separate line, and calculate SHA-256 from the JAR uploaded to the release.
 
 ## v2.0.0 (2025-05-30)
 
@@ -21,7 +21,7 @@
 ## [Unreleased] (v1.0.1)
 
 ### 🚀 New Features
-- Added Spring Boot Actuator for Ochestrator server
+- Added Spring Boot Actuator for the Orchestrator server
 
 ## v1.0.0 (2024-10-18)
 
